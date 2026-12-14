@@ -18,3 +18,6 @@ bind diff O !@gh browse %(commit)
 set diff-options = -m --first-parent
 set diff-highlight = true
 set main-view = id date author:maxwidth=25 commit-title:graph=yes,refs=yes
+
+# see https://github.com/jonas/tig/blob/master/contrib/large-repo.tigrc
+set show-changes = no
